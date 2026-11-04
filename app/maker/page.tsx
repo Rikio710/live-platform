@@ -7,7 +7,7 @@ import { MAKERS, type Maker } from '@/lib/makers'
 
 /**
  * 「つくる」の親ページ（2026-11 追加）: SNS でシェアしてもらう画像づくりページ（私を構成する9選など）への入口。
- *   子ページは /make/[slug]（lib/makers.ts の一覧）。見本の画像には実在の人気アーティストを使う。
+ *   子ページは /maker/[slug]（lib/makers.ts の一覧）。見本の画像には実在の人気アーティストを使う。
  */
 
 export const revalidate = 604800 // 7日
@@ -18,8 +18,8 @@ const DESCRIPTION = '選ぶだけで「私を構成するアーティスト9選�
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  alternates: { canonical: '/make' },
-  openGraph: { title: `${TITLE} | LiveVault`, description: DESCRIPTION, url: 'https://livevault.jp/make' },
+  alternates: { canonical: '/maker' },
+  openGraph: { title: `${TITLE} | LiveVault`, description: DESCRIPTION, url: 'https://livevault.jp/maker' },
   twitter: { card: 'summary_large_image', title: `${TITLE} | LiveVault`, description: DESCRIPTION },
 }
 
@@ -152,7 +152,7 @@ function MakerCard({ maker, artists }: { maker: Maker; artists: SampleArtist[] }
     </>
   )
   return live ? (
-    <Link href={`/make/${maker.slug}`} className="glass rounded-2xl overflow-hidden flex flex-col hover:border-white/20 transition-colors">{body}</Link>
+    <Link href={`/maker/${maker.slug}`} className="glass rounded-2xl overflow-hidden flex flex-col hover:border-white/20 transition-colors">{body}</Link>
   ) : (
     <div className="glass rounded-2xl overflow-hidden flex flex-col" aria-disabled="true">{body}</div>
   )

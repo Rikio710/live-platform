@@ -65,7 +65,7 @@ async function buildSitemapUncached(id: number): Promise<MetadataRoute.Sitemap> 
     { url: `${siteUrl}/request`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${siteUrl}/contact`, lastModified: now, changeFrequency: 'monthly', priority: 0.3 },
     { url: `${siteUrl}/articles`, lastModified: now, changeFrequency: 'daily', priority: 0.8 },
-    { url: `${siteUrl}/make`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
+    { url: `${siteUrl}/maker`, lastModified: now, changeFrequency: 'weekly', priority: 0.7 },
     ...Object.keys(ARTICLE_CATEGORIES).map(c => ({
       url: `${siteUrl}/articles/category/${c}`, lastModified: now, changeFrequency: 'weekly' as const, priority: 0.7,
     })),

@@ -1,6 +1,6 @@
 /**
- * 「つくる」（/make）: SNS でシェアしてもらうための診断・まとめ画像づくりページの一覧（2026-11 追加）
- *   親ページ app/make/page.tsx がこの一覧からカードを並べる。子ページを作ったら status を 'live' にする。
+ * 「つくる」（/maker）: SNS でシェアしてもらうための診断・まとめ画像づくりページの一覧（2026-11 追加）
+ *   親ページ app/maker/page.tsx がこの一覧からカードを並べる。子ページを作ったら status を 'live' にする。
  */
 
 export type MakerStatus = 'live' | 'soon'
@@ -12,7 +12,7 @@ export type Maker = {
   lead: string
   /** 何を選ぶか（カード下の小さい表示） */
   pick: string
-  /** カードの見本の種類（app/make/page.tsx の MakerPreview） */
+  /** カードの見本の種類（app/maker/page.tsx の MakerPreview） */
   preview: 'grid-artists' | 'grid-songs' | 'timeline' | 'setlist' | 'year' | 'best-live'
   status: MakerStatus
 }

@@ -20,7 +20,7 @@ const STORAGE_KEY = 'lv_signup_prompt_until'
 const SUPPRESS_DAYS = 14
 const SHOW_AFTER_MS = 8000
 const SHOW_AFTER_SCROLL_PX = 400
-const EXCLUDED_PREFIXES = ['/login', '/auth', '/setup-profile', '/admin', '/mypage', '/contact', '/request', '/make'] // /make は画像づくりの途中で邪魔になるため
+const EXCLUDED_PREFIXES = ['/login', '/auth', '/setup-profile', '/admin', '/mypage', '/contact', '/request', '/maker'] // /maker は画像づくりの途中で邪魔になるため
 
 /** 表示例に使う公演（参戦履歴）とアーティスト（フォロー中）。消えた・画像がないものは表示時に飛ばす */
 const SAMPLE_CONCERT_IDS = [

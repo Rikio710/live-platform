@@ -1,6 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      // 2026-11 「つくる」ページを /make → /maker に変更（/make は少しの間だけ公開していた）
+      { source: '/make', destination: '/maker', permanent: true },
+      { source: '/make/:path*', destination: '/maker/:path*', permanent: true },
+    ]
+  },
   async headers() {
     return [
       {
