@@ -12,5 +12,7 @@
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
   "triggers": { "crons": ["0 4 * * *", "5 15 * * *"] },
   "observability": { "enabled": true },
+  // 12/19 サイトマップは Supabase に1,000件ずつ何度も取りに行く（無料プランの50回では Too many subrequests で 500）。Workers Paid が要る
+  "limits": { "subrequests": 10000 },
   "workers_dev": true
 }
