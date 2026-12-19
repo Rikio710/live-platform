@@ -42,3 +42,8 @@ next-env.d.ts
 
 # ローカルの作業ログ
 crawl.log
+
+# Cloudflare（12/19）
+.open-next
+.wrangler
+.dev.vars

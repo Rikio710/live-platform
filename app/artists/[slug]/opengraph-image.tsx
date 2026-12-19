@@ -1,7 +1,6 @@
 import { ImageResponse } from 'next/og'
 import { createAdminClient } from '@/lib/supabase/admin'
 
-export const runtime = 'edge'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -115,12 +114,13 @@ export default async function Image({ params }: { params: Promise<{ slug: string
                 fontSize: '22px',
                 color: '#8888aa',
                 lineHeight: 1.5,
-                display: '-webkit-box',
+                display: 'flex',
                 overflow: 'hidden',
                 marginBottom: '32px',
               }}
             >
-              {description.slice(0, 60)}{description.length > 60 ? '...' : ''}
+              {/* 12/19 Cloudflare の画像作成は「子が2つ以上の div に display: flex」が必須。文字を1つにまとめた */}
+              {`${description.slice(0, 60)}${description.length > 60 ? '...' : ''}`}
             </div>
           )}
 

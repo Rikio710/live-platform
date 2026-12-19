@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import './globals.css'
 import Header from '@/components/Header'
 import Link from 'next/link'
-import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
 import SignupPrompt from '@/components/SignupPrompt'
 
@@ -54,7 +53,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </footer>
         <SignupPrompt />
-        <Analytics />
         {/* Google Tag Manager */}
         <Script id="gtm" strategy="afterInteractive">{`
           (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

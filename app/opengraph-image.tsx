@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og'
 
-export const runtime = 'edge'
 export const alt = 'LiveVault | ライブ参戦・セトリ記録サービス'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
