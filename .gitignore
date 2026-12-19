@@ -48,3 +48,4 @@ crawl.log
 .wrangler
 .dev.vars
 .cron_secret_cloudflare
+.crawl_secret
