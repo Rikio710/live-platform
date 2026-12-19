@@ -47,3 +47,4 @@ crawl.log
 .open-next
 .wrangler
 .dev.vars
+.cron_secret_cloudflare
