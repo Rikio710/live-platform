@@ -10,7 +10,7 @@
   "d1_databases": [{ "binding": "NEXT_TAG_CACHE_D1", "database_name": "livevault-tags", "database_id": "413964af-f316-4065-ab25-541ae6f6059d" }],
   "durable_objects": { "bindings": [{ "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DOQueueHandler"] }],
-  "triggers": { "crons": ["0 4 * * *", "5 15 * * *"] },
+  "triggers": { "crons": ["0 4 * * *", "5 15 * * *", "*/10 * 2,3 * *"] },
   "observability": { "enabled": true },
   // 12/19 サイトマップは Supabase に1,000件ずつ何度も取りに行く（無料プランの50回では Too many subrequests で 500）。Workers Paid が要る
   "limits": { "subrequests": 10000 },

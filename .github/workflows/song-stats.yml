@@ -2,8 +2,9 @@ name: Song Stats Monthly
 
 # セトリ分析（定番曲ランキング）の月次更新。全アーティスト分が終わるまで API を繰り返し呼ぶ
 on:
-  schedule:
-    - cron: '0 18 1 * *'  # 毎月2日 3:00（JST）
+  # 12/20 定期実行は Cloudflare の Cron Triggers（worker.ts）に移した。手動で回すときだけ使う
+  # schedule:
+  #   - cron: '0 18 1 * *'  # 毎月2日 3:00（JST）
   workflow_dispatch:         # 手動実行も可能
 
 jobs:

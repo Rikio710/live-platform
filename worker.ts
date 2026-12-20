@@ -4,7 +4,8 @@
 // @ts-expect-error ビルドでできるファイル
 import { default as handler } from "./.open-next/worker.js";
 
-const CRON: Record<string, string> = { "0 4 * * *": "/api/cron/articles", "5 15 * * *": "/api/cron/daily-revalidate" };
+// 12/20 毎月の曲の集計（song-stats）も GitHub Actions から移す（GitHub の CRAWL_SECRET が要らなくなる）。2日・3日（UTC）に10分おき、残りがなければすぐ終わる
+const CRON: Record<string, string> = { "0 4 * * *": "/api/cron/articles", "5 15 * * *": "/api/cron/daily-revalidate", "*/10 * 2,3 * *": "/api/cron/song-stats" };
 
 export default {
   fetch: handler.fetch,
